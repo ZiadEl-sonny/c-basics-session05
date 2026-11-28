@@ -45,25 +45,33 @@ namespace c_basics_session05
 
             #region question5
             //Using the Genre enum above, print the underlying int value of
-           // Genre.Fiction, Genre.NonFiction, and Genre.Science by casting each to int
-           // 1.Fiction
-            Genre genre = Genre.Fiction;
-            int genreFiction =  (int) genre;
-            Console.WriteLine(genreFiction);
-            Console.WriteLine("--------------------");
+            // Genre.Fiction, Genre.NonFiction, and Genre.Science by casting each to int
+            // 1.Fiction
+            //Genre genre = Genre.Fiction;
+            //int genreFiction =  (int) genre;
+            //Console.WriteLine(genreFiction);
+            //Console.WriteLine("--------------------");
 
 
-            //2.NonFiction
-            genre = Genre.NonFiction;
-            int genreNonFiction =  (int) genre;
-            Console.WriteLine(genreNonFiction);
-            Console.WriteLine("--------------------");
+            ////2.NonFiction
+            //genre = Genre.NonFiction;
+            //int genreNonFiction =  (int) genre;
+            //Console.WriteLine(genreNonFiction);
+            //Console.WriteLine("--------------------");
 
-            //3.Science
-             genre = Genre.Science;
-            int genreScience =  (int) genre;
-            Console.WriteLine(genreScience);
+            ////3.Science
+            // genre = Genre.Science;
+            //int genreScience =  (int) genre;
+            //Console.WriteLine(genreScience);
 
+            #endregion
+
+            #region question6
+            //Given int genreNumber = 1;, cast it into a Genre value and print the result.
+            int genreNumber = 1;
+            Genre genreValue = new Genre();
+            genreValue = (Genre) genreNumber;
+            Console.WriteLine(genreValue);
             #endregion
 
 
