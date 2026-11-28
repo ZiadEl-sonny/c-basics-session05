@@ -8,11 +8,21 @@
             //Add a private string password = "secret"; field to a Book class. Try to print it from Main
             // (outside the class). What happens, and why?
 
-            Book book = new Book();
-            Console.WriteLine(book.password);
+            //Book book = new Book();
+            //Console.WriteLine(book.password);
 
             // error, because the field "password is in accessible in the Main,
             // due to the Access Modifier "private" that make it accessible only in its class
+
+            #endregion
+
+            #region question2
+            //Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile?
+           // Why ?
+           Book book = new Book();
+            Console.WriteLine(book.copiesInStock);
+
+            // yes it compiles, because the Access Modifier "internal " Make it accessible Over the one "Local" project 
 
             #endregion
 
